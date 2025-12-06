@@ -1,0 +1,22 @@
+__pycache__/
+log/
+main.build/
+main.exe
+main.cmd
+# Python / build
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PyInstaller artifacts
+build/
+dist/
+
+# logs
+log/
+*.log
+
+# OS junk
+Thumbs.db
+.DS_Store
